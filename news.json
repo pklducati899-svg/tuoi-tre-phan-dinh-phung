@@ -1,0 +1,59 @@
+[
+  {
+    "id": "hd_2027_01",
+    "title": "Lễ ra quân Xuân tình nguyện 2027",
+    "organization": "Đoàn",
+    "summary": "Chương trình mở đầu năm mới, hỗ trợ cộng đồng và dọn dẹp cảnh quan đô thị trên địa bàn phường.",
+    "content": "Đoàn phường Phan Đình Phùng tổ chức Lễ ra quân Xuân tình nguyện 2027 với sự tham gia của đoàn viên, thanh niên các chi đoàn tổ dân phố. Các đội hình sẽ triển khai vệ sinh môi trường, bóc xóa quảng cáo rao vặt và thăm hỏi các hộ gia đình có hoàn cảnh khó khăn.",
+    "startTime": "2027-01-20T07:30:00",
+    "location": "Nhà văn hóa phường Phan Đình Phùng",
+    "registrationUrl": "https://forms.google.com/example-xuan-tinh-nguyen-2027",
+    "registrationDeadline": "2027-01-18T23:59:00",
+    "images": [
+      "https://picsum.photos/id/1018/800/600",
+      "https://picsum.photos/id/1015/800/600",
+      "https://picsum.photos/id/1019/800/600"
+    ]
+  },
+  {
+    "id": "hd_2027_02",
+    "title": "Giải bóng đá thanh niên Hội LHTN phường 2027",
+    "organization": "Hội",
+    "summary": "Sân chơi thể thao giao lưu, rèn luyện sức khỏe cho hội viên thanh niên các khu dân cư.",
+    "content": "Hội Liên hiệp Thanh niên phường tổ chức giải bóng đá giao hữu nhằm tăng cường tinh thần đoàn kết giữa các chi hội. Các đội bóng đăng ký danh sách vận động viên qua biểu mẫu trực tuyến trước ngày bốc thăm.",
+    "startTime": "2027-02-14T14:00:00",
+    "location": "Sân vận động phường Phan Đình Phùng",
+    "registrationUrl": "https://forms.google.com/example-bong-da-2027",
+    "registrationDeadline": "2027-02-10T17:00:00",
+    "images": []
+  },
+  {
+    "id": "hd_2026_03",
+    "title": "Ngày hội Chủ nhật xanh tháng 12/2026",
+    "organization": "Đoàn",
+    "summary": "Tổng vệ sinh tuyến đường thanh niên tự quản và trồng bổ sung cây xanh.",
+    "content": "Hoạt động đã thu hút đông đảo đoàn viên tham gia thu gom rác thải nhựa, chăm sóc bồn hoa và tuyên truyền phân loại rác tại nguồn cho người dân địa phương.",
+    "startTime": "2026-12-20T07:00:00",
+    "location": "Tuyến đường thanh niên tự quản",
+    "registrationUrl": "https://forms.google.com/example-chu-nhat-xanh",
+    "registrationDeadline": "2026-12-19T18:00:00",
+    "images": [
+      "https://picsum.photos/id/1043/800/600",
+      "https://picsum.photos/id/1044/800/600"
+    ]
+  },
+  {
+    "id": "hd_2026_04",
+    "title": "Tọa đàm chuyển đổi số trong công tác Hội",
+    "organization": "Hội",
+    "summary": "Chia sẻ kinh nghiệm ứng dụng công cụ số trong quản lý hội viên và truyền thông cơ sở.",
+    "content": "Buổi tọa đàm đã tổng kết các mô hình truyền thông số hiệu quả trong năm 2026 và thảo luận giải pháp nâng cao tương tác với thanh niên trên mạng xã hội.",
+    "startTime": "2026-11-15T08:30:00",
+    "location": "Hội trường UBND phường Phan Đình Phùng",
+    "registrationUrl": null,
+    "registrationDeadline": null,
+    "images": [
+      "https://picsum.photos/id/1073/800/600"
+    ]
+  }
+]
